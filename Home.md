@@ -16,25 +16,25 @@ Tomcat 7.0
 Java 1.8
 
 ### Setting up the environment (by Nathan Martins)
-1 - Download and Install Java 1.8 and TomCat 7.0
-2 - Open tomcat in eclipse and in Server Locations check "Use Tomcat installation"
-3 - Create a New java project and select the source of crowd-debug-firefly
-4 - Open Project properties go to project facets and click in Convert to facet form and check Dynamic Web Module
-	- 4.1 Find PropertyManager.java (Ctrl+Shift+R will help)
-	- 4.2 	change the path of fileName, devPropertyPath, serverPropertyPath;
-5 - Go to FileUpload.jsp and click in Run As -> On Server
-6 - Check Manually define a new server
-7 - Choose tomcat v7.0
-8 - Click in configure runtime enviroments, selecet Apache tomcat v7.0 and click in Edit
-9 - Chose JRE 1.8 and finish.
-10 - Back to Run on Server, click Finish
+1. Download and Install Java 1.8 and TomCat 7.0
+1. Open tomcat in eclipse and in Server Locations check "Use Tomcat installation"
+1. Create a New java project and select the source of crowd-debug-firefly
+1. Open Project properties go to project facets and click in Convert to facet form and check Dynamic Web Module
+1. Find PropertyManager.java (Ctrl+Shift+R will help)
+1. Change the path of fileName, devPropertyPath, serverPropertyPath;
+1. Go to FileUpload.jsp and click in Run As -> On Server
+1. Check Manually define a new server
+1. Choose tomcat v7.0
+1. Click in configure runtime enviroments, selecet Apache tomcat v7.0 and click in Edit
+1. Chose JRE 1.8 and finish.
+1. Back to Run on Server, click Finish
 
 ### Running an Example:
 
-**1. Upload a failing program file**
-1.1 Set the folders in the following file: edu.uci.ics.sdcl.firefly.PropertyManager.java
-1.2 Run the following page in Tomcat FileUpload.jsp
-1.3 Enter the following data:
+### Upload a failing program file
+1. Set the folders in the following file: edu.uci.ics.sdcl.firefly.PropertyManager.java
+1. Run the following page in Tomcat FileUpload.jsp
+1. Enter the following data:
 
 **Suspicious file**: <github>/firefly/samples/10-VoldemortVersioning/13buggy_VectorClock_buggy.txt
 
@@ -42,14 +42,16 @@ Java 1.8
 
 **Method Name**:merge
 
-1.4. Click  "Generate Worker Sessions" and inspect the output (number of questions generated etc)
+1. Click  "Generate Worker Sessions" and inspect the output (number of questions generated etc)
 
-**2. Let's answer a question**
-2.1 Run the following page in Tomcat ConsentForm.jsp
-2.2 Take the test
-2.3 Answer one single question and the survey at the end
+### Let's answer a question
+1. Run the following page in Tomcat ConsentForm.jsp
+1. Take the test
+1. Read the failure description, the question, the highlighted source code
+1. Choose one the answer options and submit
+1. Take the survey and voilà! You are done!
 
-**3. Results?**
-3.1 Look at the logs in the folder defined in the following property you configured before
+### Results?
+Look at the logs in the folder defined in the following property you configured before
 PropertyManager.devPropertyPath 
 
