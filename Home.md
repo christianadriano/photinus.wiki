@@ -25,7 +25,7 @@ Java 1.8
 1. Go to FileUpload.jsp and click in Run As -> On Server
 1. Check Manually define a new server
 1. Choose tomcat v7.0
-1. Click in configure runtime enviroments, selecet Apache tomcat v7.0 and click in Edit
+1. Click in configure run time environments, select Apache tomcat v7.0 and click in Edit
 1. Chose JRE 1.8 and finish.
 1. Back to Run on Server, click Finish
 
@@ -45,7 +45,7 @@ Java 1.8
 1. Click  "Generate Worker Sessions" and inspect the output (number of questions generated etc)
 
 ### Let's answer a question
-1. Run the following page in Tomcat ConsentForm.jsp
+1. Run the following page in Tomcat ConsentForm.jsp?fileName=HIT01_8
 1. Take the test
 1. Read the failure description, the question, the highlighted source code
 1. Choose one the answer options and submit
